@@ -14,7 +14,7 @@ from greet import greet
 print(greet("World"))  # -> "Hello, World!"
 ```
 
-## Runing the tests
+## Running the tests
 
 ```bash
 python -m pytest
